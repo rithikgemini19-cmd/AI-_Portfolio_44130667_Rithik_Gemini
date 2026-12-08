@@ -1,0 +1,101 @@
+review_id,product,rating,review_text,review_date
+1,JBL Earbuds,4,Good product with decent quality.,2026-06-11
+2,Samsung Galaxy S24,5,Very happy with the purchase.,2026-01-30
+3,Sony Headphones,5,Excellent product! Amazing quality.,2026-06-21
+4,iPhone 16,3,"Not bad, not great.",2026-05-20
+5,Sony Headphones,3,"Some features are good, others need improvement.",2026-09-11
+6,OnePlus 13,4,Delivery was good but packaging could improve.,2026-10-29
+7,JBL Earbuds,5,Superb performance and battery life.,2026-07-19
+8,OnePlus 13,3,Average product. Nothing special.,2026-09-11
+9,JBL Earbuds,3,Average product. Nothing special.,2026-04-08
+10,JBL Earbuds,2,Too expensive for this quality.,2026-06-01
+11,OnePlus 13,4,Delivery was good but packaging could improve.,2026-11-28
+12,Sony Headphones,1,Terrible customer service.,2026-09-20
+13,JBL Earbuds,5,Superb performance and battery life.,2026-07-28
+14,iPhone 16,4,Good product with decent quality.,2026-04-06
+15,JBL Earbuds,2,Too expensive for this quality.,2026-02-17
+16,Samsung Galaxy S24,2,Poor battery life and disappointing performance.,2026-08-01
+17,iPhone 16,4,Delivery was good but packaging could improve.,2026-07-09
+18,Samsung Galaxy S24,1,Product stopped working after two days.,2026-04-23
+19,JBL Earbuds,5,Very happy with the purchase.,2026-11-21
+20,Sony Headphones,5,Superb performance and battery life.,2026-01-10
+21,Samsung Galaxy S24,1,Very poor quality. Waste of money.,2026-08-22
+22,Sony Headphones,1,Terrible customer service.,2026-04-25
+23,OnePlus 13,1,Terrible customer service.,2026-11-26
+24,Samsung Galaxy S24,2,Not satisfied with the purchase.,2026-09-11
+25,OnePlus 13,3,Product works fine but delivery was late.,2026-03-05
+26,OnePlus 13,2,Not satisfied with the purchase.,2025-12-12
+27,OnePlus 13,1,Worst product. Completely disappointed.,2026-03-25
+28,JBL Earbuds,1,Product stopped working after two days.,2026-11-13
+29,JBL Earbuds,5,Worth every rupee. Highly recommended.,2026-04-21
+30,OnePlus 13,1,Product stopped working after two days.,2026-10-23
+31,iPhone 16,5,Delivery was fast and packaging was perfect.,2026-08-27
+32,Samsung Galaxy S24,4,Value for money.,2025-12-30
+33,Samsung Galaxy S24,2,Not satisfied with the purchase.,2025-12-21
+34,OnePlus 13,1,Very poor quality. Waste of money.,2026-04-02
+35,JBL Earbuds,2,Not satisfied with the purchase.,2026-01-10
+36,iPhone 16,4,Nice design and good performance.,2026-07-30
+37,Sony Headphones,1,Very poor quality. Waste of money.,2025-12-15
+38,Samsung Galaxy S24,3,Quality is okay but price is high.,2026-07-01
+39,OnePlus 13,3,Product works fine but delivery was late.,2026-06-23
+40,iPhone 16,2,Product quality is below expectations.,2026-02-23
+41,OnePlus 13,4,Value for money.,2026-09-11
+42,JBL Earbuds,1,Product stopped working after two days.,2026-08-24
+43,JBL Earbuds,1,Very poor quality. Waste of money.,2026-05-17
+44,JBL Earbuds,2,Product quality is below expectations.,2026-10-19
+45,iPhone 16,1,Very poor quality. Waste of money.,2026-04-11
+46,Sony Headphones,1,Worst product. Completely disappointed.,2026-03-19
+47,JBL Earbuds,3,"Some features are good, others need improvement.",2026-09-12
+48,iPhone 16,3,Quality is okay but price is high.,2025-12-12
+49,OnePlus 13,3,Average product. Nothing special.,2026-02-23
+50,OnePlus 13,5,Superb performance and battery life.,2026-10-27
+51,Sony Headphones,4,Good product with decent quality.,2026-11-05
+52,OnePlus 13,1,Worst product. Completely disappointed.,2026-09-30
+53,iPhone 16,2,Poor battery life and disappointing performance.,2026-10-26
+54,JBL Earbuds,5,Worth every rupee. Highly recommended.,2025-12-31
+55,iPhone 16,5,Excellent product! Amazing quality.,2026-01-19
+56,Sony Headphones,3,Product works fine but delivery was late.,2026-04-08
+57,JBL Earbuds,3,"Not bad, not great.",2026-02-14
+58,JBL Earbuds,2,Too expensive for this quality.,2026-07-21
+59,JBL Earbuds,3,Quality is okay but price is high.,2026-11-01
+60,Samsung Galaxy S24,3,Average product. Nothing special.,2026-05-04
+61,iPhone 16,5,Delivery was fast and packaging was perfect.,2026-03-21
+62,OnePlus 13,2,Delivery was delayed and packaging was damaged.,2026-08-13
+63,Sony Headphones,3,"Not bad, not great.",2026-09-24
+64,iPhone 16,3,Quality is okay but price is high.,2026-05-19
+65,Sony Headphones,3,"Not bad, not great.",2026-10-18
+66,Sony Headphones,5,Delivery was fast and packaging was perfect.,2026-09-20
+67,OnePlus 13,3,"Some features are good, others need improvement.",2026-11-20
+68,Samsung Galaxy S24,2,Product quality is below expectations.,2026-01-24
+69,Samsung Galaxy S24,1,Absolutely not recommended.,2026-07-31
+70,Sony Headphones,2,Product quality is below expectations.,2026-08-31
+71,JBL Earbuds,2,Product quality is below expectations.,2026-09-13
+72,OnePlus 13,5,Very happy with the purchase.,2026-12-01
+73,iPhone 16,4,Value for money.,2026-04-04
+74,Sony Headphones,4,Happy with the product overall.,2026-07-01
+75,Sony Headphones,3,Quality is okay but price is high.,2026-03-03
+76,Sony Headphones,2,Delivery was delayed and packaging was damaged.,2026-07-09
+77,iPhone 16,5,Very happy with the purchase.,2026-02-12
+78,JBL Earbuds,2,Too expensive for this quality.,2026-02-20
+79,OnePlus 13,4,Good product with decent quality.,2026-05-18
+80,JBL Earbuds,4,Delivery was good but packaging could improve.,2026-07-08
+81,OnePlus 13,2,Delivery was delayed and packaging was damaged.,2026-11-17
+82,Samsung Galaxy S24,2,Product quality is below expectations.,2025-12-30
+83,iPhone 16,1,Absolutely not recommended.,2026-11-27
+84,Samsung Galaxy S24,2,Delivery was delayed and packaging was damaged.,2026-06-06
+85,Sony Headphones,3,"Not bad, not great.",2026-11-21
+86,Samsung Galaxy S24,3,"Not bad, not great.",2026-06-15
+87,JBL Earbuds,1,Product stopped working after two days.,2026-05-05
+88,iPhone 16,4,Happy with the product overall.,2026-09-18
+89,JBL Earbuds,2,Not satisfied with the purchase.,2026-02-18
+90,JBL Earbuds,4,Happy with the product overall.,2026-11-16
+91,iPhone 16,3,"Not bad, not great.",2026-09-03
+92,Samsung Galaxy S24,3,"Not bad, not great.",2026-09-03
+93,iPhone 16,1,Terrible customer service.,2026-09-11
+94,iPhone 16,2,Poor battery life and disappointing performance.,2026-04-03
+95,Sony Headphones,5,Superb performance and battery life.,2026-09-22
+96,OnePlus 13,4,Nice design and good performance.,2026-05-22
+97,iPhone 16,1,Absolutely not recommended.,2026-01-08
+98,Sony Headphones,2,Not satisfied with the purchase.,2026-10-25
+99,JBL Earbuds,5,Excellent product! Amazing quality.,2026-09-30
+100,Sony Headphones,5,Excellent product! Amazing quality.,2026-10-27
